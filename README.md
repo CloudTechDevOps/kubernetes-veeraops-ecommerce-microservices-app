@@ -86,6 +86,10 @@ sudo dnf install mariadb105-server -y
 
 mysql -h rds-endpoint -u admin -p < test.sql
 ```
+
+```
+Run Dpeloyment pipeline -application-build.yml
+```
 ### Step 10 : Deploy Backend
 ```bash
 cd k8s-argocd/backend
