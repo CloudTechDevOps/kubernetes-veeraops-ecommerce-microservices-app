@@ -18,7 +18,7 @@ data:
 
   MAIL_SERVER: "smtp.gmail.com"
   MAIL_PORT: "587"
-  MAIL_USERNAME: "veeraopstechnologies@gmail.com" 
-  MAIL_PASSWORD: "myak lkvr bwdr wkfs"
+  MAIL_USERNAME: "veerababu.narni232@gmail.com" 
+  MAIL_PASSWORD: "npsj kiqv speo anfn"
   MAIL_USE_TLS: "true"
   MAIL_USE_SSL: "false"
